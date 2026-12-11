@@ -1,0 +1,94 @@
+BMI-BRO — Copyright, licensing and source notices
+Copyright (c) 2026 Soumen Purkayastha (original project contributions).
+
+SOFTWARE SCOPE
+The MIT notice below applies only to the original software expression in
+these files (paths relative to the website directory). No blanket MIT
+licence applies to this site or repository.
+  js/app.mjs
+  js/core/calculations.mjs
+  js/core/content.mjs
+  js/core/eligibility.mjs
+  js/core/interpretation.mjs
+  js/core/lifestyle.mjs
+  js/core/report.mjs
+  js/core/rules.mjs
+  js/core/session.mjs
+  js/core/state.mjs
+  js/core/validation.mjs
+  js/ui/content.mjs
+  js/ui/workflow.mjs
+
+Third-party material, scientific source text and facts, educational prose,
+branding, illustrations and the favicon are outside this MIT grant. This
+scope does not restrict rights independently granted by source owners or law.
+The original software may be reused under MIT; the project's educational
+adaptations are separately licensed, as described below.
+
+MIT License
+
+Copyright (c) 2026 Soumen Purkayastha
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+WHO-DERIVED EDUCATIONAL CONTENT
+The English and Bangla activity dictionaries (js/content/en.mjs and
+js/content/bn.mjs), and the four UI_REPORT_*_GUIDE entries named below in
+both js/content/ui-en.mjs and js/content/ui-bn.mjs, are licensed as project
+educational contributions under CC BY-NC-SA 4.0 International, to the
+extent the project has rights to license them. This includes the adaptation,
+translation, summarization and project-added educational wording. The
+scope also covers WHO-derived activity statements in index.html that
+reproduce these entries. Rights of the original source owner are retained.
+  UI_REPORT_WALK_GUIDE
+  UI_REPORT_MOVE_GUIDE
+  UI_REPORT_EVERYDAY_GUIDE
+  UI_REPORT_STRENGTH_GUIDE
+Licence: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+Source: WHO guidelines on physical activity and sedentary behaviour.
+Geneva: World Health Organization; 2020. CC BY-NC-SA 3.0 IGO.
+https://www.who.int/publications/i/item/9789240015128
+BMI-BRO provides a shortened, adapted educational presentation and project
+Bangla translation. WHO did not create these adaptations or translations;
+WHO is not responsible for their content or accuracy. The original English
+edition is the binding and authentic edition. No endorsement is implied.
+WHO copyright policy: https://www.who.int/about/policies/publishing/copyright
+
+CDC AND NHS REFERENCES
+CDC: Adult BMI Categories, general adult profile (age 20+).
+https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html
+The original guidance is freely available on the CDC website. Project
+wording and implementation are not official CDC material or endorsements.
+No endorsement by CDC, ATSDR, HHS or the United States Government is implied.
+Applicable source terms: https://www.cdc.gov/Other/imagereuse.html
+NHS: Overweight and obesity, supplementary population-limitations reference.
+https://www.nhs.uk/conditions/overweight-and-obesity/
+Project wording is not an official NHS translation. Source terms, including
+OGL where applicable: https://www.nhs.uk/our-policies/terms-and-conditions/
+Third-party rights and applicable original terms are retained; no separate
+right to reuse protected source expression is granted by this notice.
+
+OTHER MATERIAL
+The BMI-BRO name, logo, artwork, favicon, remaining interface text and
+HTML/CSS outside the identified educational adaptation scope are not
+licensed under MIT or under the above educational adaptation licence.
+Original rights are reserved except where expressly granted above or
+permitted by law. No third-party logos or endorsement are claimed.
+No blanket trademark permission is granted. No claim of trademark clearance,
+clinical validation, WCAG compliance or absolute privacy is made.
